@@ -1,0 +1,85 @@
+# ---------------------------------------------------------------------------
+# divermaster_control — keep the repo to source only
+# ---------------------------------------------------------------------------
+
+# Build output ---------------------------------------------------------------
+build/
+debug/
+release/
+Debug/
+Release/
+*.o
+*.obj
+*.exe
+*.dll
+*.lib
+*.a
+*.pdb
+*.ilk
+*.exp
+*.idx
+
+# Qt -------------------------------------------------------------------------
+*.pro.user
+*.pro.user.*
+*.qbs.user
+*.qbs.user.*
+Makefile
+Makefile.Debug
+Makefile.Release
+moc_*.cpp
+moc_*.h
+moc_predefs.h
+qrc_*.cpp
+ui_*.h
+object_script.*
+.qmake.stash
+.qtc_clangd/
+
+# IDE / editor ---------------------------------------------------------------
+.vscode/
+.vs/
+.idea/
+*.swp
+*~
+
+# Documentation & thesis -----------------------------------------------------
+*.md
+*.tex
+*.bib
+*.mmd
+*.pdf
+*.txt
+# LaTeX intermediates
+*.aux
+*.log
+*.out
+*.toc
+*.bbl
+*.blg
+*.synctex.gz
+
+# Images & media -------------------------------------------------------------
+*.png
+*.jpg
+*.jpeg
+*.gif
+*.bmp
+*.svg
+*.ico
+*.mp4
+*.avi
+
+# Data / captures ------------------------------------------------------------
+sonar_videos/
+pictures/
+
+# Archives -------------------------------------------------------------------
+*.zip
+*.7z
+*.rar
+*.tar
+*.gz
+
+# Explicit keeps -------------------------------------------------------------
+!.gitignore

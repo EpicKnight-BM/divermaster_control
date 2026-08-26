@@ -2,7 +2,7 @@
 #include "ui_mainwindow.h"
 #include <QDebug>
 #include "imu_udp.h"
-#include <QRegularExpression>  // Add this at the top
+#include <QRegularExpression>  
 #include <QFileDialog>
 #include <QScreen>
 #include <QGuiApplication>
@@ -333,10 +333,7 @@ MainWindow::MainWindow(QWidget *parent)
         qDebug() << "IMUReceiver started on UDP port 9999";
     }
 
-
-    // Statusbar point cloud toggle removed — use the UI button `pointCloudToggle` instead.
-
-
+    
     m_timer = new QTimer(this);
     connect(m_timer, &QTimer::timeout, this, &MainWindow::advanceFrame);
 
