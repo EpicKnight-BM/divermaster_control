@@ -83,3 +83,4 @@ pictures/
 
 # Explicit keeps -------------------------------------------------------------
 !.gitignore
+!README.md
